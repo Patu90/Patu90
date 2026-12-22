@@ -1,6 +1,6 @@
 # Hi, I'm Prathamesh Suryawanshi 👋
 
-### Aspiring AI/ML Engineer | Generative AI Enthusiast
+### Aspiring AI/ML Engineer | Generative AI 
 
 I'm passionate about building intelligent applications using Artificial Intelligence, Machine Learning, and Generative AI. I enjoy exploring Large Language Models, Retrieval-Augmented Generation (RAG), and developing practical AI-powered solutions.
 
